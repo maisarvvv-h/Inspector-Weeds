@@ -45,7 +45,7 @@ The project integrates deep learning, web development, and business intelligence
 
 ### Dashboard
 
-*Insert dashboard screenshot here.*
+![Dashboard](weed_monitoring_dashboard.png)
 
 ### Image Upload
 
