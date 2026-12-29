@@ -21,16 +21,6 @@ The project integrates deep learning, web development, and business intelligence
 - Support treatment prioritisation, resource allocation and operational cost estimation.
 - Develop an integrated platform connecting computer vision with business intelligence.
 
-## Key Features
-
-| Feature | Functionality |
-|---|---|
-| Image Upload | Upload plantation images for AI-powered weed analysis. |
-| Weed Segmentation | Identify weed coverage using semantic segmentation. |
-| Interactive Dashboard | Visualise weed distribution, severity and plantation-level insights. |
-| Analysis Results | Review individual image predictions and infestation measurements. |
-| Treatment Planning | Prioritise treatment zones and estimate resource requirements and operational costs. |
-
 ## System Workflow
 
 1. Plantation images are uploaded through the web application.
@@ -49,15 +39,15 @@ The project integrates deep learning, web development, and business intelligence
 
 ### Image Upload
 
-*Insert image upload screenshot here.*
+![Image Upload](image_upload.png)
 
 ### Analysis Results
 
-*Insert analysis results screenshot here.*
+![Analysis Results](image_analysis_results.png)
 
 ### Treatment Planning
 
-*Insert treatment planning screenshot here.*
+![Treatment Planning](treatment_planning.png)
 
 
 ## Acknowledgements
