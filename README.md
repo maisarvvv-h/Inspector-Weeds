@@ -11,7 +11,7 @@ The project integrates deep learning, web development, and business intelligence
 |---|---|---|
 | Website Development | Web application, system integration and dashboard | [View Repository](https://github.com/maisarvvv-h/inspector-weeds-website) |
 | Model Development | Dataset preparation, model training and evaluation | [View Repository](https://github.com/maisarvvv-h/inspector-weeds-model-development) |
-| Video Demonstration | Walkthrough of the system and its functionalities | [Watch Demo](https://youtu.be/Yz84dOH-UzM?si=V3xdwjchbxqumnqO) |
+| Video Demonstration | Walkthrough of the system and its functionalities | [▶️ Watch Demo](https://youtu.be/Yz84dOH-UzM?si=V3xdwjchbxqumnqO) |
 
 ## Project Objectives
 
