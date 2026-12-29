@@ -29,25 +29,23 @@ The project integrates deep learning, web development, and business intelligence
 4. Analysis results are presented through the business intelligence dashboard.
 5. Treatment recommendations and resource estimates support operational decision-making.
 
-## My Role & Contributions
-
 ## Application Screenshots
 
 ### Dashboard
 
-![Dashboard](weed_monitoring_dashboard.png)
+<img src="weed_monitoring_dashboard.png" alt="Dashboard" width="80%">
 
 ### Image Upload
 
-![Image Upload](image_upload.png)
+<img src="image_upload.png" alt="Image Upload" width="80%">
 
 ### Analysis Results
 
-![Analysis Results](image_analysis_results.png)
+<img src="image_analysis_results.png" alt="Analysis Results" width="80%">
 
 ### Treatment Planning
 
-![Treatment Planning](treatment_planning.png)
+<img src="treatment_planning.png" alt="Treatment Planning" width="80%">
 
 
 ## Acknowledgements
